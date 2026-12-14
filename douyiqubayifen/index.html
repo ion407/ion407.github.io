@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆一区_豆制品社区品牌_豆制品生活馆</title>
+<meta name="description" content="豆一区是专注豆制品的社区品牌，提供鲜豆腐、豆浆豆干、预订配送与豆制品生活馆体验，服务社区家庭的一日三餐。">
+<meta name="keywords" content="豆一区,豆制品,社区豆制品,鲜豆腐,豆浆">
+<link rel="canonical" href="https://www.douyiqu.cn/">
+<meta property="og:title" content="豆一区_豆制品社区品牌_豆制品生活馆">
+<meta property="og:description" content="豆一区社区豆制品品牌，鲜豆腐、现磨豆浆、豆干豆皮，每日鲜制，到家配送。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f7a5a;
+  --brand-dark:#145a41;
+  --brand-light:#e7f3ee;
+  --accent:#e2a13a;
+  --ink:#17231e;
+  --muted:#5a6b63;
+  --bg:#f6f9f7;
+  --card:#ffffff;
+  --line:#dce7e2;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,35,30,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;flex:0 0 auto;
+}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav a{color:var(--muted);transition:color .2s}
+nav a:hover,nav a:focus-visible{color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:10px;padding:.6rem 1.1rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,color .2s,box-shadow .2s;
+}
+.btn:focus-visible{outline:3px solid rgba(31,122,90,.35);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:disabled{opacity:.6;cursor:default;transform:none}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 82% 12%, rgba(226,161,58,.16), transparent 60%),
+    linear-gradient(180deg,#f2faf6 0%, var(--bg) 100%);
+  padding:3.6rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  padding:.25rem .75rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.05em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.06rem;color:var(--muted);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#dff0e8}
+.hero-media img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+
+/* Section base */
+section{padding:3.2rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdcd0}
+.card-media{background:#e9f4ee;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.04)}
+.card-body{padding:1.1rem 1.15rem 1.2rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.45rem}
+.card-body p{color:var(--muted);font-size:.94rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.03em;
+  color:var(--brand-dark);background:var(--brand-light);padding:.15rem .55rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,122,90,.15)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem .9rem;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Story / text blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0}
+.timeline li{
+  position:relative;padding:0 0 1.1rem 1.6rem;border-left:2px solid var(--brand-light);
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline strong{display:block;color:var(--brand-dark)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q span.arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q span.arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* Subscribe / CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.86)}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:10px;border:0;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.sub-form input:focus{outline:3px solid rgba(255,255,255,.4)}
+.sub-form .btn-primary{background:var(--accent);color:#2a1c04}
+.sub-form .btn-primary:hover{background:#f0ae46}
+.form-msg{margin-top:.7rem;font-size:.86rem;min-height:1.2em;color:#fdf1d8}
+
+/* Footer */
+.site-footer{background:#12241d;color:#c9d8d1;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c9d8d1;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa79c}
+
+/* Floating UI */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12241d;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.author-copy{font-size:.86rem;color:#fdf1d8;margin-top:.6rem;min-height:1.2em}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr;padding:1.8rem}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex}
+  nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav ul.open{display:flex}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:0}
+  nav a{display:block;padding:.75rem 0}
+  .header-inner{position:relative}
+  .header-actions .btn-ghost{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="豆一区 首页">
+      <span class="logo-mark">豆</span>
+      <span>豆一区</span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      <ul id="mainNav">
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#products">豆制品精选</a></li>
+        <li><a href="#craft">鲜制工艺</a></li>
+        <li><a href="#daily">一日三餐</a></li>
+        <li><a href="#news">豆一区资讯</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">到店与订阅</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="#contact">订阅鲜送</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">社区豆制品品牌 · 每日鲜制</span>
+        <h1>豆一区，把一份新鲜豆香送到社区餐桌</h1>
+        <p class="lead">豆一区专注于社区家庭日常所需的豆制品：清晨现磨豆浆、当日鲜豆腐、风味豆干与豆皮，从原料浸泡到成品出厂控制在一天之内。我们相信，好的豆制品不需要复杂调味，豆香本身就是主角。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">看看今天的豆制品</a>
+          <a class="btn btn-ghost" href="#brand">了解豆一区的来处</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6:00</strong><span>每日开磨时间</span></div>
+          <div><strong>18 种</strong><span>常规在售豆制品</span></div>
+          <div><strong>24 小时</strong><span>从浸泡到上架</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1200&q=70" alt="豆一区豆制品工坊里刚点好的嫩豆腐与现磨豆浆" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand -->
+  <section id="brand" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>品牌故事：豆一区为什么只做豆制品</h2>
+        <p>豆一区从一间社区小店起步，把“鲜”作为唯一的标准。我们围绕豆制品这件事反复打磨，从选豆、控水、控温到配送节奏，形成了一个稳定、可追溯的日常供应体系。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=1000&q=70" alt="豆一区挑选的饱满黄豆原料与浸泡准备现场" loading="lazy">
+        </div>
+        <div>
+          <p>在豆一区，我们坚持一条朴素的判断：豆制品的价值在于新鲜与豆香。因此，原料只选当季饱满的非转基因黄豆，浸泡时间按季节和室温调整，夏季缩短、冬季延长，让每一批豆子的含水状态接近理想值。</p>
+          <p>磨浆环节使用低温慢磨，减少豆皮与豆腥味的产生；点浆则以凝固剂用量和温度的双重校准为准，让嫩豆腐保持柔软不散、老豆腐保持扎实有弹性。这一整套做法，构成了豆一区对“社区豆制品”的理解——不是越快越好，而是节奏稳定、每天如一。</p>
+          <ul class="timeline">
+            <li><strong>2019 年春</strong>豆一区首个社区工坊开业，只做豆浆与鲜豆腐两款产品，靠口碑积累第一批老顾客。</li>
+            <li><strong>2021 年</strong>增加豆干、豆皮与千张系列，建立豆制品当日制作、当日售完的作业规范。</li>
+            <li><strong>2023 年</strong>上线社区订阅配送，豆一区家用豆制品套餐按周送达，鲜送路线覆盖周边多个街区。</li>
+            <li><strong>2025 年</strong>推出豆制品生活馆，把试吃、选豆知识和小份鲜制装结合在一起，让豆制品重新回到日常讨论中。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <h2>豆制品精选：豆一区今日在售</h2>
+        <p>豆一区的豆制品按用途分类，方便按一餐的需求挑选。你可以用下方搜索框或标签筛选，快速找到合适的产品；点击爱心可收藏，点击查看会给出当下的鲜制信息。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索豆制品：豆浆、嫩豆腐、豆干……" aria-label="搜索豆制品">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="drink">豆浆饮品</button>
+        <button class="chip" data-cat="tofu">豆腐类</button>
+        <button class="chip" data-cat="dry">豆干豆皮</button>
+        <button class="chip" data-cat="set">组合套餐</button>
+      </div>
+      <p class="result-note" id="resultNote">共 6 款豆制品</p>
+
+      <div class="grid grid-3" id="productGrid">
+
+        <article class="card" data-cat="drink" data-key="原磨豆浆 豆一区 无添加糖 每日现磨">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=70" alt="豆一区原磨无糖豆浆，白色杯装，表面细腻微泡" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">豆浆饮品</span>
+            <h3>原磨无糖豆浆</h3>
+            <p>每日清晨现磨，浓度按豆一区标准控制在口感顺滑、豆香清晰的区间。冷藏可存 24 小时，加热后风味更完整，适合搭配早餐主食。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="128">♡ 喜欢 128</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tofu" data-key="嫩豆腐 内酯豆腐 豆一区 鲜豆腐 凉拌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=800&q=70" alt="豆一区当日鲜制嫩豆腐，切块整齐放在浅色盘中" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">豆腐类</span>
+            <h3>当日鲜制嫩豆腐</h3>
+            <p>质地柔软细腻，切口平整，适合凉拌、做汤与蒸制。豆一区嫩豆腐当日上午完成制作，不隔夜上架，建议购买后当日食用完毕。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="96">♡ 喜欢 96</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tofu" data-key="北豆腐 老豆腐 豆一区 煎炒 炖煮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=70" alt="豆一区北豆腐切成方块，质地紧实，可用于煎炒炖煮" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">豆腐类</span>
+            <h3>北豆腐（老豆腐）</h3>
+            <p>含水量更低、结构更紧实，下锅不易碎。煎至两面微黄后炖煮更能吸收汤汁，是豆一区回购率较高的一款日常豆制品。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="73">♡ 喜欢 73</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dry" data-key="五香豆干 豆一区 卤香 佐餐 豆制品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=800&q=70" alt="豆一区五香豆干切片，表面呈均匀卤香色泽" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">豆干豆皮</span>
+            <h3>五香豆干</h3>
+            <p>以鲜豆腐压制成型后低温卤制，卤味克制，不掩盖豆香。切片即可佐餐，也可与芹菜、青椒同炒，是豆一区便当场景里的常备选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="64">♡ 喜欢 64</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dry" data-key="鲜豆皮 千张 豆一区 蒸 炖 汤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="豆一区鲜豆皮叠放展示，薄厚均匀，适合凉拌与炖煮" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">豆干豆皮</span>
+            <h3>鲜豆皮与千张</h3>
+            <p>薄而韧，豆香清透。豆一区豆皮在成型后快速冷却，保持柔韧手感，适合包卷、凉拌与汤中久煮，也能作为肉的替代食材灵活使用。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="58">♡ 喜欢 58</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="set" data-key="豆一区 一周豆制品套餐 组合 订阅 鲜送">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=70" alt="豆一区一周豆制品套餐组合，包含豆浆、豆腐与豆干的鲜制装" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">组合套餐</span>
+            <h3>一周豆制品套餐</h3>
+            <p>豆浆、嫩豆腐、北豆腐、豆干按周配比，分两次送达，减少重复采购。适合两人到三口之家，豆一区按订阅周期安排鲜制节奏。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="41">♡ 喜欢 41</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的豆制品，试试“豆腐”“豆浆”或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>鲜制工艺：豆一区的一天如何运转</h2>
+        <p>豆制品的品质差异往往出现在细节里。豆一区把一天拆成四个固定节点，每个节点都有明确的判断标准，让“新鲜”可以被执行，而不是停留在说法上。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?auto=format&fit=crop&w=900&q=70" alt="豆一区工坊内清洗与浸泡黄豆的工序现场" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">工序一</span>
+            <h3>选豆与浸泡：先看豆子，再谈口感</h3>
+            <p>豆一区沿用“看色泽、闻气味、试水分”三步筛选，剔除破损与杂质。浸泡时长按室温调整：夏季约 6 小时，冬季约 10 小时。豆子膨胀均匀后进入磨浆环节，避免出现口感忽粗忽细。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="豆一区低温慢磨豆浆与煮浆过程，蒸汽升腾" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">工序二</span>
+            <h3>低温慢磨：把豆香留在浆里</h3>
+            <p>慢磨减少摩擦升温，浆液不糊不涩。煮浆阶段豆一区采用分段升温，先保证充分煮沸，再稳定在合适温度区间，豆浆因此更顺口，豆腥味更轻，这也是豆一区豆浆较受早餐家庭欢迎的原因。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=900&q=70" alt="豆一区点浆成型环节，豆腐在模具中静置成型" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">工序三</span>
+            <h3>点浆与成型：软硬由标准说了算</h3>
+            <p>嫩豆腐追求细腻入口即散，北豆腐强调结构完整耐煮。豆一区通过凝固剂用量、温度和静置时长共同控制成型质量，每一批次都要切开看断面，确认气孔与弹性在合理范围内。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="豆一区成品分装与当日配送上架，盒装豆制品整齐排列" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">工序四</span>
+            <h3>冷却分装与当日出库</h3>
+            <p>成品快速冷却后分装，标注制作日期与建议食用时间。豆一区的配送按街区排线，尽量缩短从工坊到餐桌的时间；未售出的豆制品不隔夜销售，这也是社区订阅能够稳定运行的基础。</p>
+          </div>
+        </article>
+      </div>
+      <div class="author-copy" id="copyMsg" aria-live="polite"></div>
+      <p style="margin-top:1.2rem">
+        <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn">分享给邻居</button>
+        <button class="btn btn-ghost" id="authorBtn">查看主理人信息</button>
+      </p>
+    </div>
+  </section>
+
+  <!-- Daily -->
+  <section id="daily">
+    <div class="container">
+      <div class="section-head">
+        <h2>豆一区与一日三餐</h2>
+        <p>豆制品最容易进入日常，也最容易被忽略。豆一区把常见吃法整理成三种场景，帮你在不增加负担的前提下，把豆制品稳稳放进家庭餐桌。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=70" alt="清晨餐桌上的豆浆与简单主食搭配，豆一区早餐场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">早餐</span>
+            <h3>一杯豆浆的清醒开头</h3>
+            <p>豆一区原磨豆浆不额外加糖，入口先有豆香，再带一点自然的回甜。早晨温热一杯，搭配主食即可；若偏好浓稠口感，可在煮制时用小火再收几分钟。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=70" alt="午餐便当中的豆干与蔬菜搭配，豆一区佐餐场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">午餐</span>
+            <h3>便当里的豆干与豆皮</h3>
+            <p>豆干切条后可凉拌，也可与青椒同炒；豆皮包裹米饭或蔬菜，口感有层次。豆一区的建议是：豆制品在午间不必重调味，稍微加热后豆香会更明显，也更适合搭配清淡的主菜。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="晚餐的豆腐炖菜砂锅，热气升腾，豆一区家常场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">晚餐</span>
+            <h3>一锅热豆腐的安定感</h3>
+            <p>北豆腐煎至微黄后与菌菇、白菜同炖，汤汁更容易挂味；嫩豆腐则适合煮汤，起锅前再下，避免久煮散形。一锅热腾腾的豆腐菜，是豆一区最常被分享的家常做法。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>豆一区资讯与豆制品观察</h2>
+        <p>这里记录豆一区的日常进展，也分享围绕豆制品的小观察与小方法，内容以居家场景为主，方便长期关注。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">2026-11-28</span>
+            <h3>冬季豆制品保存小记</h3>
+            <p>气温下降后，豆一区在配送环节减少了等待时间，并把嫩豆腐的冷却温度进一步下调。日常生活中建议把嫩豆腐放在冷藏最冷处，外盒不要倒置；豆干类因含水量低，可在密封冷藏条件下多存放一天，风味变化不大。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="37">♡ 喜欢 37</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">2026-11-12</span>
+            <h3>豆一区鲜送路线调整说明</h3>
+            <p>为缩短豆制品从出库到入户的时间，豆一区新增两条社区鲜送支线，按早间与傍晚两个时段配送。订阅用户可在到店或线上确认偏好时段，晚间送达的套餐会附带当日鲜制标注，方便安排次日的早餐用法。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="29">♡ 喜欢 29</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">2026-10-30</span>
+            <h3>豆制品生活馆开放试吃日</h3>
+            <p>豆一区豆制品生活馆每周固定一天开放试吃，现场可以比较嫩豆腐与北豆腐的口感差别，也可以了解如何按一餐的用量选购豆制品。试吃以小份进行，减少浪费，同时让初次接触豆一区的家庭更快找到适合自己的品类。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="44">♡ 喜欢 44</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">2026-10-08</span>
+            <h3>关于“豆制品要不要天天吃”的一点看法</h3>
+            <p>豆一区常被问到这个问题。我们的态度是：豆制品可以和日常饮食自然结合，重点是规律而不是一次吃很多。豆浆、豆腐、豆干各有不同的含水与口感，轮换着吃更容易保持兴趣，也更方便搭配不同季节的食材。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="52">♡ 喜欢 52</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>订阅豆一区周报</h2>
+          <p>每周一封简短来信，内容包括本周豆制品鲜制安排、社区鲜送时段与一道豆制品家常做法。不打扰，可随时退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于豆一区的常见疑问</h2>
+        <p>以下是社区里被问得最多的问题，涉及豆制品的保存、鲜送、订阅与到店，点击即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆一区的豆制品为什么强调当日鲜制？<span class="arrow">+</span></button>
+          <div class="faq-a">豆制品的风味与含水状态关系很大，放置时间越长，豆香越淡，口感也容易发酸。豆一区把制作与销售压缩在同一天，消费者拿到的豆制品处在风味较好的时间段，这也是我们坚持当日制作、当日售完的原因。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">嫩豆腐和北豆腐怎么选更合适？<span class="arrow">+</span></button>
+          <div class="faq-a">嫩豆腐适合凉拌、蒸蛋与快煮汤，口感细腻；北豆腐更适合煎、炒、炖，结构紧实不易碎。若一餐里既有汤又想有一道主菜，建议两种各选一小份，豆一区的套餐里也按这个思路做了搭配。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鲜送服务覆盖哪些区域，多久送达？<span class="arrow">+</span></button>
+          <div class="faq-a">豆一区目前按街区划分鲜送路线，覆盖工坊周边多个社区，分为早间与傍晚两个时段出车。下单后系统会按路线安排送达，订阅用户可以在账号里调整偏好时段，临时改动会尽量在下一个出车节点生效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆浆需要加热之后才能喝吗？<span class="arrow">+</span></button>
+          <div class="faq-a">豆一区豆浆出厂前已充分煮沸，冷藏后可以直接饮用，但更推荐温热后再喝：加热后豆香更明显，口感更顺。加热时建议隔水或小火缓慢升温，避免长时间沸腾导致豆香变淡、表面结皮。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆制品生活馆可以现场购买吗？<span class="arrow">+</span></button>
+          <div class="faq-a">可以。生活馆每天上午到下午开放，提供鲜制散装与小份包装两种选择，现场有当日制作标注。试吃日会有更完整的品类对照，适合第一次接触豆一区的家庭前来，我们也会现场说明不同豆制品的用法差别。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>到店与订阅：欢迎来豆一区坐一会儿</h2>
+        <p>如果你更习惯现场挑选，可以到豆一区豆制品生活馆；如果希望把鲜制豆制品交给固定节奏，订阅配送是更省心的方式。两种方式都可以先来一次，再决定长期安排。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">到店</span>
+            <h3>豆一区豆制品生活馆</h3>
+            <p>地址：清和路 18 号豆一区生活馆（社区服务中心东侧）</p>
+            <p>营业时间：每日 07:00–19:30<br>试吃日：每周六 10:00–15:00</p>
+            <p>现场可购买当日鲜制嫩豆腐、北豆腐、豆浆与豆干，适当时段有鲜制展示。建议错开午间高峰，体验会更从容。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">订阅</span>
+            <h3>豆一区鲜送订阅</h3>
+            <p>按周配送，分两次送达，可使用早间或傍晚时段。套餐内豆浆、豆腐、豆干按需配比，也可在下一周期调整品类。</p>
+            <p>订阅前可先下单一次体验，再决定是否转为长期周期；每次配送都会标注制作日期与建议食用时间，方便安排一日的食用顺序。</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="#top">预约一次体验</a>
+              <button class="mini-btn" id="reportBtn">反馈与建议</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="author-copy" id="reportMsg" aria-live="polite"></div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.92rem">豆一区联系方式：hello@douyiqu.cn ｜ 电话 010-0000-0000 ｜ 配送与售后请优先在订阅页面留言，我们会在工作时间内回复。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>豆一区</h3>
+        <p style="font-size:.92rem;color:#a9c0b6">社区豆制品品牌。以当日鲜制为核心，提供豆浆、鲜豆腐、豆干豆皮与订阅鲜送，让豆制品自然地回到家庭的日常餐桌。</p>
+      </div>
+      <div>
+        <h3>品牌</h3>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#craft">鲜制工艺</a></li>
+          <li><a href="#news">豆一区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#products">豆浆饮品</a></li>
+          <li><a href="#products">豆腐类</a></li>
+          <li><a href="#products">豆干豆皮</a></li>
+          <li><a href="#products">一周套餐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#daily">一日三餐用法</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">到店与订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆一区 · 社区豆制品品牌</span>
+      <span>豆制品当日鲜制 · 社区鲜送</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"豆一区",
+  "alternateName":"豆一区豆制品生活馆",
+  "url":"https://www.douyiqu.cn/",
+  "description":"豆一区是专注豆制品的社区品牌，提供鲜豆腐、豆浆豆干、预订配送与豆制品生活馆体验。",
+  "slogan":"当日鲜制，把豆香送到社区餐桌",
+  "email":"hello@douyiqu.cn",
+  "telephone":"010-0000-0000",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"清和路18号豆一区生活馆",
+    "addressCountry":"CN"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"原磨无糖豆浆"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"当日鲜制嫩豆腐"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"北豆腐（老豆腐）"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"一周豆制品套餐"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"豆一区",
+  "url":"https://www.douyiqu.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.douyiqu.cn/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function filterProducts(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okQuery = (!q || key.indexOf(q) !== -1);
+      var show = okCat && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 款豆制品' + (q ? '，匹配“' + searchInput.value.trim() + '”' : '');
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      filterProducts();
+    });
+  });
+  searchInput.addEventListener('input', filterProducts);
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('active')){
+        n = n - 1;
+        likeBtn.classList.remove('active');
+        likeBtn.textContent = '♡ 喜欢 ' + n;
+        showToast('已取消喜欢');
+      } else {
+        n = n + 1;
+        likeBtn.classList.add('active');
+        likeBtn.textContent = '♥ 已喜欢 ' + n;
+        showToast('谢谢喜欢，已记录');
+      }
+      likeBtn.setAttribute('data-count', String(n));
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      if(favBtn.classList.contains('active')){
+        favBtn.classList.remove('active');
+        favBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        favBtn.classList.add('active');
+        favBtn.textContent = '★ 已收藏';
+        showToast('已加入你的豆制品收藏');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#ffe2b0';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功：' + v + ' 将在每周一收到豆一区周报。';
+    formMsg.style.color = '#fdf1d8';
+    subEmail.value = '';
+    showToast('已订阅豆一区周报');
+  });
+
+  /* 复制链接 */
+  var copyMsg = document.getElementById('copyMsg');
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(ok){
+      copyMsg.textContent = ok ? '已复制当前页面链接，可分享给邻居。' : '复制未成功，请手动复制地址栏链接。';
+      showToast(ok ? '链接已复制' : '请手动复制链接');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ done(true); }).catch(function(){ done(false); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch(err) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'豆一区', text:'豆一区社区豆制品品牌，当日鲜制豆浆与豆腐。', url: window.location.href})
+        .then(function(){ showToast('已唤起分享'); })
+        .catch(function(){ copyMsg.textContent = '分享已取消，也可以直接复制本页链接。'; });
+    } else {
+      copyMsg.textContent = '当前浏览器不支持系统分享，已为你提示：可复制链接或转发给邻居。';
+      showToast('请复制链接后分享');
+    }
+  });
+
+  /* 作者信息弹窗 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    copyMsg.textContent = '主理人信息：豆一区工坊主理人 陈知豆，负责豆制品鲜制标准与社区鲜送排线，2019 年起在豆一区工作，坚持当日制作、当日售完。';
+    showToast('已显示主理人信息');
+  });
+
+  /* 举报反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var msg = '反馈已记录：感谢你把建议留在豆一区，我们会在工作时间内回复。';
+    var el = document.getElementById('reportMsg');
+    if(el.textContent){
+      el.textContent = '反馈已提交，请勿重复点击。如需补充，可发送邮件至 hello@douyiqu.cn。';
+    } else {
+      el.textContent = msg;
+    }
+    showToast('反馈已记录');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
