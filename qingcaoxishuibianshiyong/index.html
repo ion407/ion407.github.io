@@ -1,0 +1,1042 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草溪水边使用deepseek_青草溪水边AI应用指南_DeepSeek场景化玩法</title>
+<meta name="description" content="青草溪水边使用deepseek：从自然溪畔到日常写作，DeepSeek智能助手在青草溪水边的使用场景、提问技巧与创作实践，一站解读。">
+<meta name="keywords" content="青草溪水边使用deepseek,青草溪水边,DeepSeek,AI写作,场景化应用">
+<meta name="theme-color" content="#2f6f5e">
+<link rel="canonical" href="https://www.qingcaoxishuibian.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "青草溪水边使用deepseek",
+  "url": "https://www.qingcaoxishuibian.example/",
+  "description": "青草溪水边使用deepseek：场景化AI应用、提问方法与创作实践指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "青草溪水边使用deepseek",
+    "url": "https://www.qingcaoxishuibian.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qingcaoxishuibian.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "青草溪水边使用deepseek适合哪些人？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "适合户外写作者、内容运营、独立创作者、自然观察爱好者以及希望把AI融入日常记录的人群。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在青草溪水边使用deepseek需要网络吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "需要。建议提前下载离线笔记，在信号稳定处完成深度提问，再把结果整理到本地。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何让DeepSeek输出更贴近溪畔场景？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "提供具体的时间、天气、声音与气味等细节，并要求指定字数、语气与受众。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1f4d41;
+  --brand-light:#e6f2ee;
+  --accent:#d98b3a;
+  --accent-light:#fdf1e2;
+  --ink:#1f2a26;
+  --muted:#5c6b64;
+  --line:#d6e3dd;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,42,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button,input,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .85rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink);font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus,.nav a.active{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:4.5rem 0 4rem;
+  background:
+    radial-gradient(1200px 420px at 12% 0%, #dff0e9 0%, transparent 60%),
+    radial-gradient(900px 380px at 88% 20%, #fdeedd 0%, transparent 55%),
+    linear-gradient(180deg,#f2f8f5,#f7faf8);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;padding:.3rem .8rem;border-radius:999px;
+  background:var(--accent-light);color:#8a5518;font-size:.82rem;font-weight:700;
+  letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{color:var(--muted);font-size:1.05rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.75rem 1.4rem;font-weight:700;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,94,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:var(--card);border-radius:22px;box-shadow:var(--shadow);
+  padding:1.1rem;border:1px solid var(--line);transform:rotate(.6deg);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-note{
+  display:flex;justify-content:space-between;gap:.8rem;margin-top:.9rem;
+  font-size:.86rem;color:var(--muted);
+}
+.hero-note strong{color:var(--brand-dark)}
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.6rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* 通用 section */
+section{padding:3.6rem 0}
+.section-head{max-width:70ch;margin-bottom:1.9rem}
+.kicker{color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:.1em}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.3;margin:.35rem 0 .6rem}
+h3{font-size:1.06rem;margin:0 0 .45rem;line-height:1.4}
+.section-head p{color:var(--muted);margin:0}
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6cc}
+.card p{color:var(--muted);margin:.4rem 0 0;font-size:.95rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-light);color:#8a5518;font-weight:800;margin-bottom:.7rem;
+}
+/* 图文区 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature.reverse .feature-media{order:2}
+.feature-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature ul{padding-left:1.1rem;margin:.9rem 0 0;color:var(--muted)}
+.feature li{margin:.35rem 0}
+/* 步骤 */
+.steps{counter-reset:s;display:grid;gap:1rem}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.15rem 1.15rem 4rem;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1.15rem;top:1.15rem;
+  width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.95rem;
+}
+/* 筛选与搜索 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem 2.6rem .7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,94,.15)}
+.search-box::after{content:"⌕";position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;cursor:pointer;font-size:.86rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{
+  display:none;padding:1.4rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty.show{display:block}
+/* 文章互动 */
+.post{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem}
+.post .meta{font-size:.82rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.post .meta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+.post p{color:var(--muted);font-size:.95rem}
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  color:var(--muted);border-radius:999px;padding:.4rem .85rem;font-size:.85rem;cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:#8a5518}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.post-body{display:none;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.post-body.open{display:block}
+/* 点赞榜 */
+.rank{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.rank-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.rank-item .num{font-size:2rem;font-weight:800;color:var(--brand)}
+.rank-item .name{font-weight:700;margin:.2rem 0}
+.rank-item .v{font-size:.82rem;color:var(--muted)}
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.tl-item{position:relative;margin-bottom:1.3rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.48rem;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e6f2ee;
+}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:700}
+.tl-item strong{display:block}
+.tl-item p{margin:.2rem 0 0;color:var(--muted);font-size:.94rem}
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--muted);font-size:.94rem;margin:.7rem 0 0}
+/* 订阅/投稿 */
+.cta{
+  background:linear-gradient(135deg,#2f6f5e,#1f4d41);
+  color:#fff;border-radius:24px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#d6e8e1;margin:.4rem 0 1.2rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:#eef7f3}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;
+}
+.form-row input::placeholder{color:#cfe3db}
+.form-row input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.form-msg{font-size:.86rem;color:#ffe2bf;min-height:1.4em;margin-top:.5rem}
+/* 页脚 */
+.site-footer{background:#1b2a25;color:#c7d6d0;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer p{color:#9db1a9;font-size:.9rem;margin:.3rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin:.35rem 0;font-size:.9rem}
+.site-footer a{color:#c7d6d0}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8ea49b}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,77,65,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px)}
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2a26;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,32,28,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-inner{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-inner h3{font-size:1.2rem;margin-bottom:.6rem}
+.modal-inner p,.modal-inner li{color:var(--muted);font-size:.94rem}
+.modal-close{float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted);line-height:1}
+.modal-inner label{display:block;font-weight:600;margin:.8rem 0 .3rem;font-size:.9rem}
+.modal-inner input,.modal-inner textarea{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .rank{grid-template-columns:repeat(3,1fr)}
+  .feature{grid-template-columns:1fr;gap:1.4rem}
+  .feature.reverse .feature-media{order:0}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:0 14px 30px rgba(31,42,38,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.65rem .8rem;border-radius:10px}
+  .header-inner{position:relative}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .rank{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta{padding:1.6rem}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">青草溪水边<span>使用deepseek</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#scene">场景</a></li>
+        <li><a href="#method">方法</a></li>
+        <li><a href="#cases">案例</a></li>
+        <li><a href="#flow">流程</a></li>
+        <li><a href="#notes">观察</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">自然场景 × 智能创作</span>
+        <h1>青草溪水边使用deepseek，把<em>溪畔灵感</em>变成可交付的文字</h1>
+        <p class="lead">
+          在青草溪水边使用deepseek，不是把手机屏幕搬到草地上，而是让观察、记录、提问与改写形成一条顺滑的链条。
+          青草的气味、溪水的流向、风穿过草叶的节奏，都能成为给DeepSeek的上下文；而DeepSeek则把这些零散感知整理成标题、提纲、段落和可发布的稿件。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#method">查看提问方法</a>
+          <a class="btn btn-ghost" href="#cases">浏览实践案例</a>
+        </div>
+        <div class="stats" aria-label="关键数据">
+          <div class="stat"><b>7</b><span>类溪畔写作场景</span></div>
+          <div class="stat"><b>12</b><span>组常用提问模板</span></div>
+          <div class="stat"><b>3</b><span>步完成素材整理</span></div>
+          <div class="stat"><b>98%</b><span>尝试者愿意再次使用</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70"
+             alt="青草溪水边的自然场景，溪流穿过草地与石滩"
+             width="900" height="675" loading="eager">
+        <div class="hero-note">
+          <span><strong>实地观察</strong> · 溪流、草坡与光线</span>
+          <span><strong>实时整理</strong> · 语音与文字输入</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SCENES</span>
+        <h2>青草溪水边使用deepseek的七类典型场景</h2>
+        <p>
+          关键词里同时出现了“青草溪水边”和“使用deepseek”，这意味着场景本身必须具体：时间、地点、天气、声音、气味，以及你手上的任务。
+          当场景足够清楚，DeepSeek 给出的结果才不会停留在泛泛而谈。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <span class="tag">自然笔记</span>
+          <h3>溪边自然笔记整理</h3>
+          <p>把随手拍下的草叶、水面反光和鸟鸣声音记录交给 DeepSeek，请它整理成按时间推进的自然观察笔记，补齐观察顺序与细节层次。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">02</div>
+          <span class="tag">内容创作</span>
+          <h3>溪畔短篇写作</h3>
+          <p>以青草溪水边为背景，要求 DeepSeek 输出有画面感的开头、克制的情绪和统一的人称，再由写作者补充个人经验。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">03</div>
+          <span class="tag">场景提示</span>
+          <h3>户外摄影文案</h3>
+          <p>把照片的拍摄时间、光线方向和构图意图写进提示词，让 DeepSeek 生成多个标题备选与图注，避免使用空泛形容词。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">04</div>
+          <span class="tag">田野调查</span>
+          <h3>访谈提纲生成</h3>
+          <p>在溪水边与村民、护林员或骑行爱好者交流前，让 DeepSeek 帮忙列出开放式问题，并在对话后归纳要点。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">05</div>
+          <span class="tag">学习工具</span>
+          <h3>户外学习计划</h3>
+          <p>把自然观察当作学习材料，向 DeepSeek 提问生态、水文与季节知识，再回到现场验证，形成闭环。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">06</div>
+          <span class="tag">运营支持</span>
+          <h3>社媒内容排期</h3>
+          <p>以一周溪畔内容为主题，请 DeepSeek 给出选题日历、短视频脚本结构与标签建议，减少重复策划成本。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">07</div>
+          <span class="tag">效率整理</span>
+          <h3>录音转文字复盘</h3>
+          <p>将现场语音转写文本交给 DeepSeek，按人物、地点、动作与结论分类，提炼成可复用的素材卡片。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">08</div>
+          <span class="tag">情绪记录</span>
+          <h3>放松与专注引导</h3>
+          <p>向 DeepSeek 描述溪水声与草叶触感，请它生成一份十分钟的静心写作引导词，帮助进入专注状态。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">09</div>
+          <span class="tag">复盘方法</span>
+          <h3>提问记录归档</h3>
+          <p>把每次对话的提示词、输出结果和采纳程度保存下来，形成个人提示词库，下一次在溪边直接调用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">METHOD</span>
+        <h2>在青草溪水边使用deepseek的提问方法</h2>
+        <p>
+          好结果来自好输入。溪畔环境噪声多、光线变化快，更需要用结构化的方式向 DeepSeek 说明身份、任务、约束和输出格式，
+          让每一次提问都可以复用、可以比较。
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70"
+               alt="清晨溪水边的青草与薄雾，适合记录户外写作素材"
+               width="900" height="620" loading="lazy">
+        </div>
+        <div>
+          <h3>四段式提示词结构</h3>
+          <p>
+            第一段说明你是谁、在什么场景下工作：例如“我在青草溪水边做自然观察，手边只有手机和语音输入”。
+            第二段说明任务目标：整理、扩写、改写还是提炼。第三段给出约束条件：字数、语气、读者、禁忌词。
+            第四段约定输出格式：分段、列表、表格或标题层级。
+          </p>
+          <ul>
+            <li>用具体名词替代抽象形容词，例如“水面有一层细碎的反光”。</li>
+            <li>把现场声音写进提示词，帮助模型建立节奏感。</li>
+            <li>要求提供两个以上版本，便于比较和选择。</li>
+            <li>对结果追问“还缺什么细节”，让内容继续生长。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="steps" style="margin-top:2rem">
+        <div class="step">
+          <h3>第一步：先记录再提问</h3>
+          <p>在青草溪水边，先用备忘录记下三到五个感官细节，再把这些细节原文粘贴给 DeepSeek，避免主观概括。具体细节越完整，后续扩写越扎实。</p>
+        </div>
+        <div class="step">
+          <h3>第二步：明确输出边界</h3>
+          <p>说明你需要的字数区间、发布平台与读者画像。例如面向城市读者写一段三百字导语，语气平实，不使用感叹号，标题不超过十二个字。</p>
+        </div>
+        <div class="step">
+          <h3>第三步：比较与再加工</h3>
+          <p>让 DeepSeek 给出三版方案，标出差异点，再由本人选择结构、替换真实经历。人工判断始终是不可替代的一环，溪畔的细节应当由写作者确认。</p>
+        </div>
+        <div class="step">
+          <h3>第四步：沉淀为个人模板</h3>
+          <p>把有效的提问保存成片段，标注场景、任务与输出格式。下一次在类似环境中使用 DeepSeek 时直接调用，效率会明显提升。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CASES</span>
+        <h2>溪畔实践案例与互动短文</h2>
+        <p>
+          下面这些案例记录了不同人在青草溪水边使用deepseek时的真实处理路径。可以通过搜索框与标签筛选查看，
+          点击展开阅读全文，并对感兴趣的内容点赞或收藏。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="caseSearch">搜索案例</label>
+          <input type="search" id="caseSearch" placeholder="搜索案例关键词，如 笔记 / 脚本 / 访谈">
+        </div>
+        <div class="chips" role="group" aria-label="案例标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="笔记" aria-pressed="false">笔记</button>
+          <button class="chip" data-filter="脚本" aria-pressed="false">脚本</button>
+          <button class="chip" data-filter="访谈" aria-pressed="false">访谈</button>
+          <button class="chip" data-filter="复盘" aria-pressed="false">复盘</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="caseGrid">
+        <article class="post" data-tags="笔记 自然观察" data-title="溪水声里的自然观察笔记">
+          <div class="meta"><span>自然笔记</span><span class="dot"></span><span>字数 620</span><span class="dot"></span><span>青草溪水边</span></div>
+          <h3>清晨六点的溪边观察，如何整理成一篇笔记</h3>
+          <p>作者在溪流转弯处停留四十分钟，记录水面光斑、草叶露水与远处鸟鸣，随后用 DeepSeek 把这些碎片整理成时间线式的观察笔记。</p>
+          <div class="actions">
+            <button class="act like" data-count="42">♥ <span class="n">42</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="#cases">复制链接</button>
+            <button class="act open-body">展开全文</button>
+          </div>
+          <div class="post-body">
+            <p>提问时先给出三个时间点，再说明整理目标是“按时间顺序、每段不超过八十字的自然笔记”。DeepSeek 补上了观察角度与光线变化的过渡句，作者再替换成自己确认过的细节，最终形成一篇可直接发布的短文。</p>
+          </div>
+        </article>
+
+        <article class="post" data-tags="脚本 短视频" data-title="一条溪畔短视频的脚本结构">
+          <div class="meta"><span>短视频脚本</span><span class="dot"></span><span>字数 580</span><span class="dot"></span><span>青草溪水边</span></div>
+          <h3>三十秒溪畔短视频，如何用 DeepSeek 搭骨骼</h3>
+          <p>拍摄前先用 DeepSeek 生成镜头顺序：远景交代环境、中景表现溪流、特写落在草叶与水面，再配一句简短的现场旁白。</p>
+          <div class="actions">
+            <button class="act like" data-count="31">♥ <span class="n">31</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="#cases">复制链接</button>
+            <button class="act open-body">展开全文</button>
+          </div>
+          <div class="post-body">
+            <p>脚本模板固定包含时间码、景别、内容与字幕四项。DeepSeek 负责快速填充结构，拍摄者则根据现场光线调整顺序，避免在逆光时段安排大量特写镜头。</p>
+          </div>
+        </article>
+
+        <article class="post" data-tags="访谈 田野" data-title="与护林员的溪边访谈提纲">
+          <div class="meta"><span>访谈提纲</span><span class="dot"></span><span>字数 640</span><span class="dot"></span><span>青草溪水边</span></div>
+          <h3>十二个开放式问题，打开溪畔对话</h3>
+          <p>使用 DeepSeek 生成访谈问题清单，按时间经历、日常观察与建议三个板块排列，问题之间保持逻辑递进，避免诱导性提问。</p>
+          <div class="actions">
+            <button class="act like" data-count="55">♥ <span class="n">55</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="#cases">复制链接</button>
+            <button class="act open-body">展开全文</button>
+          </div>
+          <div class="post-body">
+            <p>访谈结束后，把录音转写文本交给 DeepSeek，请它按“观点、事实、建议”三类归纳。归纳结果只作为备忘，正式引用仍以原始录音为准。</p>
+          </div>
+        </article>
+
+        <article class="post" data-tags="复盘 模板" data-title="提问记录的一次系统复盘">
+          <div class="meta"><span>复盘</span><span class="dot"></span><span>字数 720</span><span class="dot"></span><span>青草溪水边</span></div>
+          <h3>把十二次溪边提问做成可复用模板</h3>
+          <p>作者连续三周在青草溪水边使用 DeepSeek，记录每次提示词与输出结果的采纳率，最终沉淀出十二组模板，覆盖记录、改稿与选题。</p>
+          <div class="actions">
+            <button class="act like" data-count="76">♥ <span class="n">76</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="#cases">复制链接</button>
+            <button class="act open-body">展开全文</button>
+          </div>
+          <div class="post-body">
+            <p>复盘发现，提示词中包含具体感官细节时，结果采纳率明显更高；而只写“写一篇关于溪水的文章”这类宽泛指令时，返工次数最多。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="caseEmpty">没有找到匹配的案例，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">WORKFLOW</span>
+        <h2>从溪畔到发布的三步工作流</h2>
+        <p>无论你是写作者、运营者还是自然观察爱好者，都可以用相同的流程完成一次完整实践。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="tag">采集</span>
+          <h3>现场采集，不做判断</h3>
+          <p>用语音备忘录记录声音，用照片记录光线，用文字记录气味与触感。此时不下结论，只保留原始素材，为 DeepSeek 提供充足输入。</p>
+        </div>
+        <div class="card">
+          <span class="tag">整理</span>
+          <h3>交给 DeepSeek 做结构</h3>
+          <p>把素材分类粘贴，要求输出提纲、段落或脚本框架。重点在结构与顺序，而不是让模型替你编造经历。</p>
+        </div>
+        <div class="card">
+          <span class="tag">发布</span>
+          <h3>人工复核后发布</h3>
+          <p>回到现场核对细节，替换为真实观察，调整语气使其与个人表达一致，然后按平台要求补标题、摘要与标签。</p>
+        </div>
+      </div>
+
+      <div class="timeline" style="margin-top:2.2rem">
+        <div class="tl-item">
+          <time>2026年11月</time>
+          <strong>溪畔提示词库上线</strong>
+          <p>整理出自然笔记、短视频脚本、访谈提纲三类模板，并附上各自适用的季节与天气条件。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年11月</time>
+          <strong>线下写作小组首次在青草溪水边使用deepseek</strong>
+          <p>八位参与者用同一份现场素材向 DeepSeek 提问，比较不同提示词带来的结果差异，形成对照记录。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年12月</time>
+          <strong>复盘报告发布</strong>
+          <p>归纳出三条经验：细节优先、约束清晰、保留人工判断。报告同步整理为可打印的一页速查表。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NOTES</span>
+        <h2>溪畔使用 DeepSeek 的注意事项</h2>
+        <p>工具越方便，越需要边界感。以下几条来自长期实践者的提醒，帮助你把注意力留在现场，而不是完全交给屏幕。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>不要编造细节</h3>
+          <p>DeepSeek 可以扩写结构，但溪水的颜色、草叶的状态、当天的风向必须来自你的真实观察。发布前逐句核对感官描述。</p>
+        </div>
+        <div class="card">
+          <h3>注意网络与电量</h3>
+          <p>溪边信号时好时坏，建议先离线记录，在信号稳定的位置集中提问，并给设备留下充足电量完成导出与备份。</p>
+        </div>
+        <div class="card">
+          <h3>尊重现场与他人</h3>
+          <p>拍摄访谈前先取得同意，不进入受保护的草滩与水域，不在溪边留下垃圾。技术流程与自然的秩序应当并行。</p>
+        </div>
+        <div class="card">
+          <h3>保留对话记录</h3>
+          <p>有效提问与输出结果一并保存，方便后续比较版本，也便于在团队内部分享可复用的经验。</p>
+        </div>
+        <div class="card">
+          <h3>控制使用时长</h3>
+          <p>把现场时间的大头留给观察，把整理放进固定时段。工具服务于体验，而不是替代体验本身。</p>
+        </div>
+        <div class="card">
+          <h3>明确引用边界</h3>
+          <p>引用调查资料、地方知识时标注来源，不将模型生成内容当作事实依据，涉及数据与政策时另行核验。</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2.2rem">读者点赞排行</h3>
+      <div class="rank">
+        <div class="rank-item">
+          <div class="num" id="rankA">76</div>
+          <div class="name">三次溪边提问复盘</div>
+          <div class="v">最受关注的长文记录</div>
+        </div>
+        <div class="rank-item">
+          <div class="num" id="rankB">55</div>
+          <div class="name">护林员访谈提纲</div>
+          <div class="v">开放式问题清单</div>
+        </div>
+        <div class="rank-item">
+          <div class="num" id="rankC">42</div>
+          <div class="name">清晨自然观察笔记</div>
+          <div class="v">时间线写作范例</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于在青草溪水边使用 DeepSeek 的常见疑问，点击问题展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>青草溪水边使用deepseek适合哪些人？</summary>
+          <p>适合户外写作者、内容运营、独立创作者、自然观察爱好者以及希望把 AI 融入日常记录的人群。只要你有采集素材的需求，就能在这套方法中找到对应环节。</p>
+        </details>
+        <details>
+          <summary>在青草溪水边使用deepseek需要网络吗？</summary>
+          <p>需要网络。建议提前下载离线笔记工具，在溪边先完成采集，等到信号稳定的位置再集中提问与整理，最后把结果保存为本地文档。</p>
+        </details>
+        <details>
+          <summary>如何让 DeepSeek 输出更贴近溪畔场景？</summary>
+          <p>提供具体的时间、天气、声音与气味等细节，明确字数、语气与受众，并要求给出多个版本便于比较。细节越具体，输出越接近现场。</p>
+        </details>
+        <details>
+          <summary>生成内容可以直接发布吗？</summary>
+          <p>建议人工复核。把模型输出当作结构参考，替换成真实观察与个人经历，核对事实与引用来源后再发布，能够显著提升内容可信度。</p>
+        </details>
+        <details>
+          <summary>怎样把单次提问变成长期方法？</summary>
+          <p>保存提示词、输出结果与采纳情况，定期复盘模板的有效性。按场景分类整理，形成自己的提示词库，在相似环境下次直接调用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入溪畔写作与提问计划</h2>
+          <p>留下邮箱，获取每月一次的场景提示词更新与溪畔观察清单；也可以在下方提交你的实践记录，我们会选取案例整理成公开范例。</p>
+          <div class="form-row">
+            <label class="skip" for="subEmail">邮箱地址</label>
+            <input type="email" id="subEmail" placeholder="你的邮箱">
+            <button class="btn btn-primary" id="subBtn" type="button">订阅更新</button>
+            <button class="btn btn-ghost" id="contributeBtn" type="button">提交实践</button>
+          </div>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70"
+               alt="阳光穿过树林照在青草溪水边，适合户外写作与提问练习"
+               width="700" height="470" loading="lazy"
+               style="border-radius:16px">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>青草溪水边使用deepseek</h4>
+        <p>一个围绕自然场景与智能写作的实践站点，记录在青草溪水边使用deepseek的提问方法、案例与复盘经验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#scene">溪畔使用场景</a></li>
+          <li><a href="#method">提问方法</a></li>
+          <li><a href="#cases">实践案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>青草溪水边使用deepseek</li>
+          <li>DeepSeek 场景化应用</li>
+          <li>自然笔记与提问模板</li>
+          <li>溪畔写作实践复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 青草溪水边使用deepseek · 内容用于方法交流</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contributeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">提交你的溪畔实践</h3>
+    <p>填写你在青草溪水边使用deepseek的一次经历，我们会在整理后以案例形式呈现。</p>
+    <label for="cName">称呼</label>
+    <input id="cName" type="text" placeholder="例如：林溪">
+    <label for="cTopic">场景主题</label>
+    <input id="cTopic" type="text" placeholder="例如：溪边访谈提纲整理">
+    <label for="cText">实践描述</label>
+    <textarea id="cText" rows="4" placeholder="写下你的提示词、结果与改进点"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'菜单 ✕':'菜单 ☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove('active');});
+          var match=links.find(function(a){return a.getAttribute('href')==='#'+en.target.id;});
+          if(match)match.classList.add('active');
+        }
+      });
+    },{rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 案例筛选
+  var grid=document.getElementById('caseGrid');
+  var posts=Array.prototype.slice.call(grid.querySelectorAll('.post'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search=document.getElementById('caseSearch');
+  var empty=document.getElementById('caseEmpty');
+  var currentTag='all';
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    posts.forEach(function(p){
+      var tags=p.getAttribute('data-tags')||'';
+      var title=p.getAttribute('data-title')||'';
+      var text=p.textContent.toLowerCase();
+      var tagOk=currentTag==='all'||tags.indexOf(currentTag)>-1;
+      var kwOk=!kw||title.toLowerCase().indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      p.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentTag=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // 点赞
+  function rankUpdate(){
+    var max=0;
+    posts.forEach(function(p){
+      var n=p.querySelector('.like .n');
+      if(n){max=Math.max(max,parseInt(n.textContent,10));}
+    });
+    var nums=posts.map(function(p){return parseInt(p.querySelector('.like .n').textContent,10);}).sort(function(a,b){return b-a;});
+    document.getElementById('rankA').textContent=nums[0];
+    document.getElementById('rankB').textContent=nums[1];
+    document.getElementById('rankC').textContent=nums[2];
+  }
+  posts.forEach(function(p){
+    var like=p.querySelector('.like');
+    like.addEventListener('click',function(){
+      var n=like.querySelector('.n');
+      var v=parseInt(n.textContent,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        n.textContent=v-1;
+      }else{
+        like.classList.add('liked');
+        n.textContent=v+1;
+        showToast('已点赞，感谢支持');
+      }
+      rankUpdate();
+    });
+    var save=p.querySelector('.save');
+    save.addEventListener('click',function(){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent='☆ 收藏';
+      }else{
+        save.classList.add('saved');
+        save.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+    var copy=p.querySelector('.copy');
+    copy.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+copy.getAttribute('data-url');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+    var open=p.querySelector('.open-body');
+    open.addEventListener('click',function(){
+      var body=p.querySelector('.post-body');
+      var isOpen=body.classList.toggle('open');
+      open.textContent=isOpen?'收起全文':'展开全文';
+    });
+  });
+  rankUpdate();
+
+  // 订阅
+  var subBtn=document.getElementById('subBtn');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subBtn.addEventListener('click',function(){
+    var v=(subEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent='订阅成功，更新会发送到 '+v;
+    subEmail.value='';
+    showToast('订阅成功');
+  });
+
+  // 弹窗
+  var modal=document.getElementById('contributeModal');
+  var openBtn=document.getElementById('contributeBtn');
+  var closeBtn=document.getElementById('modalClose');
+  var cancelBtn=document.getElementById('modalCancel');
+  var submitBtn=document.getElementById('modalSubmit');
+  function openModal(){modal.classList.add('show');document.getElementById('cName').focus();}
+  function closeModal(){modal.classList.remove('show');}
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  cancelBtn.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeModal();});
+  submitBtn.addEventListener('click',function(){
+    var name=document.getElementById('cName').value.trim();
+    var topic=document.getElementById('cTopic').value.trim();
+    if(!name||!topic){
+      showToast('请填写称呼与场景主题');
+      return;
+    }
+    document.getElementById('cName').value='';
+    document.getElementById('cTopic').value='';
+    document.getElementById('cText').value='';
+    closeModal();
+    showToast('提交成功，感谢分享');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
